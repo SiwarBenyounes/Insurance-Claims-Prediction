@@ -208,8 +208,8 @@ Insurance-Claims-Prediction/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/SiwarBenyounes/insurance-claim-prediction.git
-cd insurance-claim-prediction
+git clone https://github.com/SiwarBenyounes/Insurance-Claims-Prediction
+cd Insurance-Claims-Prediction
 ```
 
 ### 2. Install the required libraries
