@@ -208,8 +208,8 @@ Insurance-Claims-Prediction/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
-cd Insurance-Claims-Prediction
+git clone https://github.com/SiwarBenyounes/insurance-claim-prediction.git
+cd insurance-claim-prediction
 ```
 
 ### 2. Install the required libraries
@@ -246,8 +246,3 @@ Siwar Ben Younes
 Engineering Student in Statistics and Data Analysis  
 École Supérieure de la Statistique et de l’Analyse de l’Information (ESSAI)  
 University of Carthage — Tunisia
-
----
-
-## 📜 License
-This project is intended for educational and academic purposes.
